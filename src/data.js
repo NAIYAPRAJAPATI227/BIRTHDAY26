@@ -82,7 +82,7 @@ export const ballonWords = [
     },
     {
         word: "Mine",
-        emoji: "🫶"
+        emoji: "🦋"
     },
 ]
 // List of words and emojis for balloons - Add your own words and emojis here, make sure to keep the format and keep 5 words only.
@@ -100,10 +100,10 @@ export const galleryScreenSubtext = "Moments I'll treasure forever ❤️"
 // Add your images inside "public/images" folder
 // Example: { "/images/1.jpg" }, Match the format and add more as needed
 export const images = [
-    "/images/1.jpg",
-    "/images/2.jpg",
-    "/images/3.jpg",
-    "/images/4.jpg",
+    "../src/images/1.jpg",
+    "../src/images/2.jpg",
+    "../src/images/3.jpg",
+    "../src/images/4.jpg",
 ]
 
 
