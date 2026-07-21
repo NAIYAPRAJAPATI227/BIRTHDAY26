@@ -100,10 +100,10 @@ export const galleryScreenSubtext = "Moments I'll treasure forever ❤️"
 // Add your images inside "public/images" folder
 // Example: { "/images/1.jpg" }, Match the format and add more as needed
 export const images = [
-    "../src/images/1.jpg",
-    "../src/images/2.jpg",
-    "../src/images/3.jpg",
-    "../src/images/4.jpg",
+    "../public/images/1.jpg",
+    "../public/images/2.jpg",
+    "../public/images/3.jpg",
+    "../public/images/4.jpg",
 ]
 
 
